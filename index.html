@@ -1,0 +1,1728 @@
+<!DOCTYPE html>
+<html lang="am">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ሴዋ ባህላዊ ቤት - Sewa Traditional House</title>
+    
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    
+    
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Noto+Sans+Ethiopic:wght@400;700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    
+    <style>
+        /* --- General Styles --- */
+        :root {
+            --primary-color: #A0522D; /* Sienna - traditional feel */
+            --secondary-color: #FDF5E6; /* Old Lace - light background */
+            --accent-color: #FFD700; /* Gold - for highlights */
+            --text-color: #333;
+            --light-text-color: #f9f9f9;
+            --background-dark: #222;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth; /* Smooth scrolling for navigation */
+        }
+
+        body {
+            /* Use different fonts for Amharic and English */
+            font-family: 'Noto Sans Ethiopic', 'Poppins', sans-serif;
+            line-height: 1.7;
+            color: var(--text-color);
+            background-color: #ffffff;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        h1, h2, h3 {
+            /* Amiri for stylish Amharic headings, Poppins as fallback */
+            font-family: 'Amiri', 'Noto Sans Ethiopic', serif;
+            color: var(--primary-color);
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+
+        p {
+            margin-bottom: 10px;
+        }
+
+        a {
+            text-decoration: none;
+            color: var(--primary-color);
+        }
+
+        .btn {
+            display: inline-block;
+            background: var(--primary-color);
+            color: var(--light-text-color);
+            padding: 12px 25px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1rem;
+            font-weight: 600;
+            transition: background-color 0.3s ease, transform 0.2s ease;
+        }
+
+        .btn:hover {
+            background-color: #8B4513; /* SaddleBrown (darker) */
+            transform: scale(1.05);
+        }
+
+        section {
+            padding: 70px 0;
+        }
+
+        /* --- Header/Navbar --- */
+        header {
+            background-color: #ffffff;
+            color: var(--primary-color);
+            padding: 15px 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        header .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.6rem;
+            font-weight: bold;
+            color: var(--primary-color);
+            font-family: 'Amiri', serif;
+        }
+
+        .navbar ul {
+            display: flex;
+            list-style: none;
+        }
+
+        .navbar ul li {
+            margin-left: 30px;
+        }
+
+        .navbar ul li a {
+            color: var(--primary-color);
+            font-weight: 600;
+            font-family: 'Poppins', sans-serif;
+            font-size: 1rem;
+            padding-bottom: 5px;
+            position: relative;
+        }
+
+        .navbar ul li a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--accent-color);
+            transition: width 0.3s ease;
+        }
+
+        .navbar ul li a:hover::after,
+        .navbar ul li a.active::after {
+            width: 100%;
+        }
+
+        /* Hamburger Menu for Mobile */
+        .menu-toggle {
+            display: none;
+            flex-direction: column;
+            cursor: pointer;
+            z-index: 1001; /* Above navbar */
+        }
+
+        .menu-toggle span {
+            height: 3px;
+            width: 25px;
+            background-color: var(--primary-color);
+            margin-bottom: 5px;
+            border-radius: 2px;
+            transition: all 0.3s ease;
+        }
+        
+        /* Hamburger animation */
+        .menu-toggle.active span:nth-child(1) {
+            transform: rotate(45deg) translate(5px, 5px);
+            z-index: 1222;
+        }
+        .menu-toggle.active span:nth-child(2) {
+            opacity: 0;
+             z-index: 1222;
+        }
+        .menu-toggle.active span:nth-child(3) {
+            transform: rotate(-45deg) translate(7px, -6px);
+             z-index: 1222;
+        }
+
+
+        /* --- Hero Section --- */
+        #hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('image sewa/main.jpg') no-repeat center center/cover;
+            height: 90vh; /* 90% of viewport height */
+            display: flex;
+            padding: 4rem 1rem ;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: var(--light-text-color);
+        }
+
+        #hero .hero-content {
+            max-width: 700px;
+        }
+
+        #hero h1 {
+            font-size: 3.8rem;
+            margin-bottom: 15px;
+            color: var(--accent-color);
+            text-shadow: 2px 2px 6px rgba(0,0,0,0.8);
+            line-height: 1.2;
+        }
+
+        #hero p {
+            font-size: 1.5rem;
+            margin-bottom: 30px;
+            color: var(--light-text-color);
+            text-shadow: 1px 1px 4px rgba(0,0,0,0.7);
+        }
+
+        /* --- About Us Section --- */
+        #about {
+            background-color: var(--secondary-color);
+            text-align: center;
+             padding: 6rem 1rem ;
+        }
+
+        #about h2 {
+            font-size: 2.8rem;
+        }
+        .about-img {
+            width: 45rem;
+            height: 20rem;
+            border-radius: .4rem;
+            margin: 3rem 1rem;
+        }
+
+        #about p {
+            font-size: 1.1rem;
+            max-width: 800px;
+            margin: 20px auto;
+            color: #555;
+        }
+
+        /* --- Menu Section --- */
+        #menu {
+            padding: 6rem 1rem ;
+            text-align: center;
+            background-color: #fff;
+        }
+
+        #menu h2 {
+            font-size: 2.8rem;
+            margin-bottom: 30px;
+        }
+
+        .menu-categories {
+            margin-bottom: 30px;
+        }
+
+        .menu-categories button {
+            background: none;
+            color: var(--text-color);
+            padding: 10px 20px;
+            border: 2px solid var(--secondary-color);
+            border-radius: 25px;
+            cursor: pointer;
+            margin: 0 5px;
+            font-size: 1rem;
+            font-weight: 600;
+            font-family: 'Poppins', sans-serif;
+            transition: all 0.3s ease;
+        }
+
+        .menu-categories button:hover,
+        .menu-categories button.active {
+            background: var(--primary-color);
+            color: var(--light-text-color);
+            border-color: var(--primary-color);
+        }
+
+        .menu-items {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+            text-align: left;
+        }
+
+        .menu-item {
+            background: var(--secondary-color);
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 5px solid var(--primary-color);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            display: none; /* Hidden by default, JS will show */
+        }
+        
+        .menu-item.show {
+            display: block;
+        }
+
+        .menu-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+        }
+
+        .menu-item h3 {
+            margin-bottom: 5px;
+            color: var(--primary-color);
+            font-size: 1.3rem;
+        }
+        
+        .menu-item p {
+            font-size: 0.9rem;
+            color: #666;
+        }
+
+        .menu-item .price {
+            font-weight: bold;
+            color: var(--primary-color);
+            font-size: 1.1rem;
+            margin-top: 10px;
+        }
+
+        /* --- Gallery Section --- */
+        #gallery {
+            padding: 3rem 1rem ;
+            background-color: #fff;
+            text-align: center;
+        }
+
+        #gallery h2 {
+            font-size: 2.8rem;
+            margin-bottom: 30px;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+        }
+
+        .gallery-item {
+            overflow: hidden;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            cursor: pointer;
+            position: relative;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.1);
+        }
+        
+        .gallery-item .overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.5);
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 2rem;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+        
+        .gallery-item:hover .overlay {
+            opacity: 1;
+        }
+
+        /* --- Modal for Gallery Images --- */
+        .modal {
+            display: none; 
+            position: fixed; 
+            z-index: 2000; 
+            padding-top: 60px; 
+            left: 0;
+            top: 0;
+            width: 100%; 
+            height: 100%; 
+            overflow: auto; 
+            background-color: rgba(0,0,0,0.95);
+        }
+
+        .modal-content {
+            margin: auto;
+            display: block;
+            width: 90%;
+            max-width: 800px;
+            animation-name: zoom;
+            animation-duration: 0.5s;
+        }
+
+        @keyframes zoom {
+            from {transform:scale(0)}
+            to {transform:scale(1)}
+        }
+
+        .close-button {
+            position: absolute;
+            top: 20px;
+            right: 35px;
+            color: #f1f1f1;
+            font-size: 40px;
+            font-weight: bold;
+            transition: 0.3s;
+            cursor: pointer;
+        }
+
+        .close-button:hover,
+        .close-button:focus {
+            color: #bbb;
+        }
+
+        /* --- Contact/Reservation Section --- */
+        #contact {
+            background-color: var(--secondary-color);
+            text-align: center;
+             padding: 4rem 1rem ;
+        }
+
+        #contact h2 {
+            font-size: 2.8rem;
+            margin-bottom: 30px;
+        }
+
+        #contact form {
+            padding: 6rem 1rem ;
+            max-width: 700px;
+            margin: 0 auto;
+            background: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            text-align: left;
+        }
+
+        .form-row {
+            display: flex;
+            gap: 20px;
+            margin-bottom: 15px;
+        }
+        
+        .form-group {
+            flex: 1;
+            margin-bottom: 15px;
+        }
+        
+        #contact form label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: 600;
+            color: var(--primary-color);
+        }
+
+        #contact form input[type="text"],
+        #contact form input[type="email"],
+        #contact form input[type="tel"],
+        #contact form input[type="date"],
+        #contact form input[type="time"],
+        #contact form input[type="number"],
+        #contact form textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-family: 'Noto Sans Ethiopic', 'Poppins', sans-serif;
+            font-size: 1rem;
+        }
+
+        #contact form textarea {
+            resize: vertical;
+            min-height: 100px;
+        }
+
+        #contact form button {
+            width: 100%;
+            padding: 12px;
+            margin-top: 10px;
+            font-size: 1.1rem;
+        }
+
+        .form-message {
+            margin-top: 15px;
+            padding: 10px;
+            border-radius: 5px;
+            display: none;
+            font-weight: 600;
+        }
+        .form-message.success {
+            display: block;
+            background-color: #d4edda;
+            color: #155724;
+            border: 1px solid #c3e6cb;
+        }
+        .form-message.error {
+            display: block;
+            background-color: #f8d7da;
+            color: #721c24;
+            border: 1px solid #f5c6cb;
+        }
+
+
+        /* --- Footer --- */
+        footer {
+            background-color: var(--background-dark);
+            color: var(--light-text-color);
+            padding: 50px 0;
+            font-size: 0.9rem;
+            margin-top: 4rem;
+            padding-top: 2rem;
+        }
+
+        footer h3 {
+            color: var(--accent-color);
+            margin-bottom: 20px;
+            font-family: 'Amiri', serif;
+            font-size: 1.5rem;
+        }
+
+        footer .footer-content {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        footer .footer-section {
+            flex: 1;
+            min-width: 250px;
+            margin-bottom: 20px;
+        }
+
+        footer .footer-section ul {
+            list-style: none;
+        }
+
+        footer .footer-section ul li {
+            margin-bottom: 10px;
+        }
+
+        footer .footer-section ul li a {
+            color: var(--light-text-color);
+            transition: color 0.3s ease;
+        }
+
+        footer .footer-section ul li a:hover {
+            color: var(--accent-color);
+        }
+
+        .social-links a {
+            color: var(--light-text-color);
+            font-size: 1.8rem;
+            margin: 0 10px;
+            transition: color 0.3s ease;
+        }
+
+        .social-links a:hover {
+            color: var(--accent-color);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            margin-top: 30px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            padding-top: 30px;
+        }
+
+
+        /* --- Responsive Design (Media Queries) --- */
+        @media (max-width: 992px) {
+            .form-row {
+                flex-direction: column;
+                gap: 0;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .navbar ul {
+                display: flex;
+                flex-direction: column;
+                width: 100%;
+                height: 100vh; /* Full height */
+                background-color: rgba(255, 255, 255, 0.98); /* Slightly transparent white */
+                position: fixed; /* Full screen overlay */
+                top: 0;
+                left: -100%; /* Hide off-screen */
+                padding: 100px 20px 20px 20px;
+                transition: left 0.3s ease-in-out;
+                z-index: 1000;
+                
+            }
+
+            .navbar ul.active {
+                left: 0; /* Slide in */
+            }
+
+            .navbar ul li {
+                margin: 20px 0;
+                text-align: center;
+            }
+            
+            .navbar ul li a {
+                font-size: 1.5rem;
+            }
+
+            .menu-toggle {
+                display: flex; /* Show hamburger */
+            }
+
+            #hero h1 {
+                font-size: 2.8rem;
+            }
+
+            #hero p {
+                font-size: 1.3rem;
+            }
+
+            .menu-items {
+                grid-template-columns: 1fr; /* Single column on small screens */
+            }
+
+            .footer-content {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .footer-section {
+                text-align: center;
+                margin: 0 0 30px 0;
+            }
+            
+            .social-links {
+                margin-top: 10px;
+            }
+             #contact h2, #about h2, #gallery h2, #menu h2 {
+                font-size: 1.9rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .logo {
+                font-size: 1.5rem;
+            }
+            #hero h1 {
+                font-size: 2.2rem;
+            }
+            #hero p {
+                font-size: 1.1rem;
+            }
+            #contact h2, #about h2, #gallery h2, #menu h2 {
+                font-size: 1.6rem;
+            }
+        }
+
+
+        /* ==============================================
+   ADDITIONAL STYLES (FOR NEW FEATURES)
+   ============================================== */
+
+/* ======== 1. CART ICON (NAVBAR) ======== */
+.cart-btn {
+    font-size: 1.5rem;
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #111827; /* Dark Color */
+    position: relative;
+}
+
+.cart-count {
+    position: absolute;
+    top: -5px;
+    right: -10px;
+    background-color: #E11D48; /* Primary Color */
+    color: #FFFFFF;
+    font-size: 0.75rem;
+    font-weight: 700;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ======== 2. CART SIDEBAR ======== */
+.cart-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 101;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+}
+
+.cart-sidebar {
+    position: fixed;
+    top: 0;
+    right: -100%; /* Start off-screen */
+    width: 100%;
+    max-width: 400px;
+    height: 100vh;
+    background-color: #FFFFFF;
+    z-index: 102;
+    display: flex;
+    flex-direction: column;
+    box-shadow: -4px 0 15px rgba(0, 0, 0, 0.15);
+    transition: right 0.4s ease;
+}
+
+/* When cart is active */
+.cart-sidebar.active {
+    right: 0;
+}
+.cart-overlay.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.cart-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem;
+    border-bottom: 1px solid #eee;
+}
+.cart-header h3 {
+    font-size: 1.5rem;
+    color: #111827;
+}
+.cart-close-btn {
+    font-size: 1.75rem;
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #374151;
+}
+
+.cart-items-list {
+    flex-grow: 1;
+    overflow-y: auto;
+    padding: 1rem;
+}
+
+.cart-item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #f0f0f0;
+}
+.cart-item img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 0.5rem;
+}
+.cart-item-info {
+    flex-grow: 1;
+}
+.cart-item-info h4 {
+    font-size: 1rem;
+    color: #111827;
+    margin-bottom: 0.25rem;
+}
+.cart-item-info p {
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+.cart-remove-btn {
+    background: none;
+    border: none;
+    font-size: 1.2rem;
+    color: #999;
+    cursor: pointer;
+    transition: color 0.3s;
+}
+.cart-remove-btn:hover {
+    color: #E11D48;
+}
+
+.cart-footer {
+    padding: 1.5rem;
+    border-top: 1px solid #eee;
+    background: #F9FAFB;
+}
+.cart-total {
+    font-size: 1.25rem;
+    margin-bottom: 1rem;
+}
+.btn-checkout {
+    /* Assuming you have .btn and .btn-primary */
+    width: 100%;
+    text-align: center;
+}
+
+/* ======== 3. 'ADD TO CART' (+) BUTTON ON MENU ======== */
+.menu-image-container {
+    position: relative; /* This might be in your code already */
+}
+.add-to-cart-btn {
+    position: absolute;
+    bottom: 1rem;
+    right: 1rem;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #E11D48; /* Primary Color */
+    color: #FFFFFF;
+    border: none;
+    font-size: 1.25rem;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    transition: background-color 0.3s, transform 0.3s;
+    z-index: 5; /* Ensure it's on top */
+}
+.add-to-cart-btn:hover {
+    background-color: #BE123C;
+    transform: scale(1.1);
+}
+
+/* ======== 4. NAVBAR ACTIVE BAR ======== */
+/* (This assumes your nav links have a class 'nav-link') */
+.nav-link {
+    position: relative;
+    padding-bottom: 0.5rem;
+}
+.nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 3px;
+    background-color: #E11D48; /* Primary Color */
+    transition: width 0.3s ease;
+}
+.nav-link.active {
+    color: #E11D48; /* Primary Color */
+}
+.nav-link.active::after {
+    width: 100%;
+}
+/* If you also want hover effect: */
+.nav-link:hover { color: #E11D48; }
+.nav-link:hover::after { width: 100%; }
+
+
+/* ======== 5. TESTIMONIALS SECTION ======== */
+#testimonials {
+    background-color: #F9FAFB; /* Light Gray */
+}
+
+.testimonial-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.testimonial-card {
+    background: #FFFFFF;
+    padding: 2rem;
+    border-radius: 1rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.testimonial-stars {
+    color: #FBBF24; /* Amber */
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+}
+.testimonial-comment {
+    font-size: 1rem;
+    font-style: italic;
+    color: #555;
+    margin-bottom: 1.5rem;
+    position: relative;
+}
+.testimonial-comment::before {
+    content: '“';
+    font-size: 3rem;
+    color: #FBBF24;
+    opacity: 0.2;
+    position: absolute;
+    top: -1rem;
+    left: -1rem;
+    z-index: 1;
+}
+
+.testimonial-author {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+.testimonial-author img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.testimonial-author p {
+    font-weight: 600;
+    color: #111827;
+}
+
+/* ======== 6. CONTACT/COMMENT SECTION ======== */
+.contact-container {
+    max-width: 700px;
+    margin: 0 auto;
+    background: #F9FAFB;
+    padding: 2.5rem;
+    border-radius: 1rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+}
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border: 1px solid #ddd;
+    border-radius: 0.5rem;
+    font-family: 'Poppins', sans-serif; /* Use your main font */
+    font-size: 1rem;
+}
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #E11D48; /* Primary Color */
+    box-shadow: 0 0 0 2px rgba(225, 29, 72, 0.2);
+}
+
+/* Assuming you have a .btn-primary class */
+.contact-form button[type="submit"] {
+    width: 100%;
+}
+
+/* ==============================================
+   CSS (ለአዳዲስ ማሻሻያዎች)
+   ============================================== */
+
+/* --- 1. ለ Gallery Hover Text --- */
+
+.gallery-item .overlay {
+    /* ቀለሙን፣ Font-size እና ሌሎችን አስተካክል */
+    display: flex;
+    flex-direction: column; /* ጽሁፉ ከ icon በታች እንዲሆን */
+    justify-content: center;
+    align-items: center;
+    transition: background-color 0.3s ease;
+}
+
+.gallery-item .overlay .bx-plus {
+    font-size: 3rem; /* የ '+' ምልክቱን መጠን */
+    transition: transform 0.3s ease;
+}
+
+.gallery-item .overlay .overlay-text {
+    font-size: 1rem;
+    font-weight: 600;
+    margin-top: 0.5rem;
+    opacity: 0; /* መጀመሪያ ጽሁፉ ይደበቃል */
+    transform: translateY(10px); /* ከታች ወደ ላይ እንዲመጣ */
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+/* Hover ሲደረግ ጽሁፉ እንዲታይ */
+.gallery-item:hover .overlay {
+    background-color: rgba(0, 0, 0, 0.7); /* ዳራው እንዲጠቁር */
+}
+.gallery-item:hover .overlay .overlay-text {
+    opacity: 1; /* ጽሁፉ ይታይ */
+    transform: translateY(0);
+}
+.gallery-item:hover .overlay .bx-plus {
+    transform: scale(1.1); /* Icon-ኑ ትንሽ ያድጋል */
+}
+
+
+/* --- 2. ለ Cart (Boxicons) --- */
+.cart-btn .bx-cart,
+.cart-close-btn .bx-x {
+    font-size: 1.7rem; /* የአይከኖቹን መጠን ማስተካከል */
+    color: #333;
+}
+.cart-btn {
+    color: #333;
+}
+
+/* --- 3. ለ Cart Remove Button (Boxicons) --- */
+.cart-item .cart-remove-btn {
+    background: none;
+    border: none;
+    font-size: 1.5rem; /* የ Remove icon መጠን */
+    color: #999;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+.cart-item .cart-remove-btn:hover {
+    color: #E11D48; /* (የ Primary ከለርህ) */
+}
+
+/* --- 4. ለ Testimonials (Boxicons) --- */
+.testimonial-stars .bx {
+    color: #FBBF24; /* (የኮከብ ከለር) */
+    font-size: 1.2rem;
+}
+/* ==============================================
+   CSS FOR MANAGER SECTION (CARDS)
+   ============================================== */
+
+#our-team {
+    padding: 60px 20px;
+    text-align: center;
+    background-color: var(--secondary-color); /* ዳራው ትንሽ እንዲለይ */
+}
+
+#our-team h2 {
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+}
+
+.section-subtitle {
+    color: #666;
+    margin-bottom: 40px;
+    font-style: italic;
+}
+
+.manager-grid {
+    display: grid;
+    /* በድጋሜ: 3 ካርዶች በአንድ መስመር እንዲቀመጡ */
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px; /* በካርዶቹ መካከል ያለውን ክፍተት */
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.manager-card {
+    background-color: #FFFFFF;
+    border-radius: 12px; /* የካርዱ ጠርዝ እንዲጠጋ */
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); /* የካርድ ጥላ */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-align: center;
+}
+
+.manager-card:hover {
+    transform: translateY(-5px); /* ሲነኩት/ሲያልፉበት ትንሽ እንዲንቀሳቀስ */
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+.manager-card img {
+    border-radius: 50%;
+    width: 7rem; /* ምስሉ የካርዱን ስፋት እንዲይዝ */
+    height: 7rem; /* ቁመቱን አስተካክል */
+    object-fit: cover; /* ምስሉ ሳይዛባ እንዲሞላ */
+    border-bottom: 3px solid #E11D48; /* ከዋናው ከለርህ ትንሽ ማስመር */
+}
+
+.manager-info {
+    padding: 20px;
+}
+
+.manager-info h3 {
+    font-size: 1.5rem;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.manager-info p {
+    font-size: 1rem;
+    color: #E11D48; /* ማዕረጉን ጎላ ለማድረግ */
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.manager-info .bio {
+    font-size: 0.95rem;
+    color: #666;
+    font-weight: 400;
+}
+
+
+/* --- Mobile Responsiveness --- */
+@media (max-width: 768px) {
+    .manager-grid {
+        /* በትንሽ ስክሪን ላይ አንድ ካርድ ብቻ እንዲያሳይ */
+        grid-template-columns: 1fr; 
+    }
+}
+
+    </style>
+</head>
+<body>
+    
+    <header>
+        <div class="container">
+            <a href="#" class="logo">ሴዋ ባህላዊ ቤት</a>
+<div class="cart-overlay" id="cart-overlay"></div>
+<button class="cart-btn" id="cart-btn" aria-label="Open Cart">
+    <i class='bx bx-cart'></i> <span class="cart-count" id="cart-count">0</span>
+</button>
+            <nav class="navbar">
+                <div class="menu-toggle" id="mobile-menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <ul class="nav-links" id="nav-links">
+                    <li><a href="#hero" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#menu" class="nav-link">Menu</a></li>
+                    <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                    <!-- <li><a href="#testimonials" class="nav-link">Testimonials</a></li>  -->
+                    <li><a href="#comments" class="nav-link">Comments</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            
+ <div class="cart-sidebar" id="cart-sidebar">
+   <div class="cart-header">
+        <h3>Your Order</h3>
+        <button class="cart-close-btn" id="cart-close-btn" aria-label="Close Cart">
+            <i class='bx bx-x'></i> </button>
+    </div>
+    <div class="cart-items-list" id="cart-items-list">
+        </div>
+    <div class="cart-footer">
+        <h3 class="cart-total" id="cart-total">Total: 0.00 ETB</h3>
+        <button class="btn btn-primary btn-checkout">Proceed to Checkout</button>
+    </div>
+</div>
+
+
+
+        </div>
+    </header>
+
+
+    <section id="hero">
+        <div class="hero-content">
+            <h1>እንኳን ወደ ሴዋ ባህላዊ ቤት በደህና መጡ (Welcome to Sewa Traditional House)</h1>
+            <p>ባህላዊ የምግብ ጥበብን በአዲስ ጣዕም ይዘን ቀርበናል (Presenting Traditional Art of Food with a New Taste)</p>
+            <a href="#menu" class="btn">ምግብ ዝርዝርን ይመልከቱ (View Our Menu)</a>
+        </div>
+    </section>
+
+    <section id="about" class="container">
+        <h2>ስለ ሴዋ ባህላዊ ቤት (About Sewa Traditional House)</h2>
+        <p>
+            በቃሊቲ ቶታል አቅራቢያ የሚገኘው ሴዋ ባህላዊ ቤት፣ የኢትዮጵያን ልብ የሚመግቡ ባህላዊ ምግቦችን በማቅረብ ይታወቃል።
+             በንፁህና ባማረ የባህል መንፈስ በተሞላ አካባቢያችን፣ እንግዶቻችን እውነተኛውን የኢትዮጵያ ምግብና መስተንግዶ እንዲቀምሱ እንጋብዛለን።
+            (Located near Kaliti Total, Sewa Traditional House is renowned for serving authentic traditional foods that nourish the Ethiopian soul. 
+            In our clean and beautiful cultural atmosphere, we invite our guests to taste true Ethiopian cuisine and hospitality.)
+        </p>
+        </indented>
+        <img class="about-img" src="image sewa/about.jpg" alt="">
+        </section>
+
+   
+    <section id="menu" class="container">
+        <h2>የምግብ ዝርዝር (Our Menu)</h2>
+        <div class="menu-categories">
+            <button class="menu-filter-btn active" data-category="all">ሁሉም (All)</button>
+            <button class="menu-filter-btn" data-category="appetizers">መክሰስ (Appetizers)</button>
+            <button class="menu-filter-btn" data-category="main-courses">ዋና ምግቦች (Main Courses)</button>
+            <button class="menu-filter-btn" data-category="drinks">መጠጦች (Drinks)</button>
+        </div>
+
+        <div class="menu-items">
+            <div class="menu-item show" data-category="appetizers">
+                <h3>የጾም ፍትፍት (Fasting Fitfit)</h3>
+                <p>በጤናማ ዘይት እና ቅመማ ቅመም የተዘጋጀ (Prepared with healthy oil and spices)</p>
+                <div class="price">250 ብር (Birr)</div>
+            </div>
+            <div class="menu-item show" data-category="appetizers">
+                <h3>ቅቅል (Kikil)</h3>
+                <p>በጣም ለስላሳ ስጋ በቅመማ ቅመም የተሰራ (Tender meat cooked with spices)</p>
+                <div class="price">300 ብር (Birr)</div>
+            </div>
+
+            <div class="menu-item show" data-category="main-courses">
+                <h3>በግ ወጥ (Lamb Stew)</h3>
+                <p>በቅቤና በባህላዊ ቅመሞች የበሰለ (Cooked with butter and traditional spices)</p>
+                <div class="price">450 ብር (Birr)</div>
+            </div>
+            <div class="menu-item show" data-category="main-courses">
+                <h3>የጥብስ አይነት (Special Tibs)</h3>
+                <p>ከጤናማ ስጋ እና አትክልት ጋር የተጠበሰ (Fried with fresh meat and vegetables)</p>
+                <div class="price">500 ብር (Birr)</div>
+            </div>
+            <div class="menu-item show" data-category="main-courses">
+                <h3>ዶሮ ወጥ (Doro Wot)</h3>
+                <p>ከእንቁላል ጋር የሚቀርብ የኢትዮጵያ ንጉስ ምግብ (Ethiopia's signature dish, served with an egg)</p>
+                <div class="price">480 ብር (Birr)</div>
+            </div>
+             <div class="menu-item show" data-category="main-courses">
+                <h3>የጾም በየአይነቱ (Vegetarian Platter)</h3>
+                <p>የተለያዩ የጾም ወጦች በአንድ ላይ (Assortment of vegetarian stews)</p>
+                <div class="price">350 ብር (Birr)</div>
+            </div>
+
+            <div class="menu-item show" data-category="drinks">
+                <h3>ጠጅ (Tej - Honey Wine)</h3>
+                <p>በቤት ውስጥ የተዘጋጀ ባህላዊ ጠጅ (Traditional homemade honey wine)</p>
+                <div class="price">100 ብር (Birr)</div>
+            </div>
+            <div class="menu-item show" data-category="drinks">
+                <h3>ቡና (Coffee)</h3>
+                <p>በባህላዊ መንገድ የተፈላ (Traditional coffee ceremony)</p>
+                <div class="price">40 ብር (Birr)</div>
+            </div>
+            <div class="menu-item show" data-category="drinks">
+                <h3>ለስላሳ (Soft Drinks)</h3>
+                <p>ኮካ፣ ስፕራይት፣ ፋንታ (Coke, Sprite, Fanta)</p>
+                <div class="price">60 ብር (Birr)</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="container">
+        <h2>Gallery</h2>
+        <div class="gallery-grid">
+            
+
+
+            
+    <div class="gallery-item" data-id="g1" data-name="ዶሮ ወጥ (Doro Wot)" data-price="480">
+        <img src="image sewa/doro.webp" alt="Doro Wot">
+        <div class="overlay add-to-cart-gallery">
+            <i class='bx bx-plus'></i> <span class="overlay-text">Add to Cart</span> </div> 
+    </div>
+    
+    <div class="gallery-item" data-id="g2" data-name="የጥብስ አይነት (Special Tibs)" data-price="500">
+        <img src="image sewa/tibs.jpg" alt="Special Tibs">
+        <div class="overlay add-to-cart-gallery">
+            <i class='bx bx-plus'></i>
+            <span class="overlay-text">Add to Cart</span>
+        </div>
+    </div>
+    
+    
+
+            <div class="gallery-item" data-id="g3" data-name="Misr ወጥ (Misr Wot)" data-price="140">
+        <img src="image sewa/misr.jpg" alt="Misr Wot">
+        <div class="overlay add-to-cart-gallery">
+            <i class='bx bx-plus'></i> <span class="overlay-text">Add to Cart</span> </div> 
+    </div>
+    
+    <div class="gallery-item" data-id="g4" data-name="Pasta (spagheti)" data-price="150">
+        <img src="image sewa/pasta1.jpg" alt="Special Tibs">
+        <div class="overlay add-to-cart-gallery">
+            <i class='bx bx-plus'></i>
+            <span class="overlay-text">Add to Cart</span>
+        </div>
+    </div>
+            
+            <div class="gallery-item" data-id="g5" data-name="chechebsa" data-price="280">
+        <img src="image sewa/chechebsa.jpg" alt="Chechebsa">
+        <div class="overlay add-to-cart-gallery">
+            <i class='bx bx-plus'></i> <span class="overlay-text">Add to Cart</span> </div> 
+    </div>
+    
+    <div class="gallery-item" data-id="g6" data-name="Tella" data-price="60">
+        <img src="image sewa/tella.jpg" alt="tella">
+        <div class="overlay add-to-cart-gallery">
+            <i class='bx bx-plus'></i>
+            <span class="overlay-text">Add to Cart</span>
+        </div>
+    </div>
+            
+           <div class="gallery-item" data-id="g7" data-name="Tej" data-price="100">
+        <img src="image sewa/tej.jpg" alt="Tej">
+        <div class="overlay add-to-cart-gallery">
+            <i class='bx bx-plus'></i> <span class="overlay-text">Add to Cart</span> </div> 
+    </div>
+    
+    <div class="gallery-item" data-id="g8" data-name="Coffe" data-price="40">
+        <img src="image sewa/coffe.jpg" alt="Coffe">
+        <div class="overlay add-to-cart-gallery">
+            <i class='bx bx-plus'></i>
+            <span class="overlay-text">Add to Cart</span>
+        </div>
+    </div>
+        </div>
+    </section>
+
+    <div id="imageModal" class="modal">
+        <span class="close-button" id="closeModal">×</span>
+        <img class="modal-content" id="modalImage">
+    </div>
+
+<section class="section" id="testimonials">
+    <div class="container">
+        <h2 class="section-title">What Our Customers Say</h2>
+        <div class="testimonial-grid">
+            
+            <div class="testimonial-card">
+              
+    <div class="testimonial-stars">
+        <i class='bx bxs-star'></i>
+        <i class='bx bxs-star'></i>
+        <i class='bx bxs-star'></i>
+        <i class='bx bxs-star'></i>
+        <i class='bx bxs-star-half'></i> </div>
+    
+                <blockquote class="testimonial-comment">
+                    "The best Kitfo I've had in Addis! The quality is amazing and the service is top-notch. Highly recommend."
+                </blockquote>
+                
+
+                
+                <div class="testimonial-author">
+                    <img src="image sewa/hayle.jpg" alt="H/yesus Megabiaw">
+                    <p>Hayleyesus Megabiaw</p>
+                </div>
+            </div>
+
+            <div class="testimonial-card">
+                
+    <div class="testimonial-stars">
+        <i class='bx bxs-star'></i>
+        <i class='bx bxs-star'></i>
+        <i class='bx bxs-star'></i>
+        <i class='bx bxs-star'></i>
+        <i class='bx bxs-star'></i>
+    </div>
+    
+
+                <blockquote class="testimonial-comment">
+                    "Absolutely delicious Doro Wot. It reminds me of my grandmother's cooking. A true authentic taste."
+                </blockquote>
+                <div class="testimonial-author">
+                    <img src="image sewa/sis.jpg" alt="Fikrte Ayalew">
+                    <p>Fikrte Ayalew</p>
+                </div>
+            </div>
+
+            <div class="testimonial-card">
+                <div class="testimonial-stars">
+        <i class='bx bxs-star'></i>
+        <i class='bx bxs-star'></i>
+        <i class='bx bxs-star'></i>
+        <i class='bx bxs-star'></i>
+        <i class='bx bxs-star'></i>
+    </div>
+                <blockquote class="testimonial-comment">
+                    "I come here for the Bozena Shiro every week. It's my comfort food! The staff is always friendly and welcoming."
+                </blockquote>
+                <div class="testimonial-author">
+                    <img src="image sewa/ess.jpg" alt="Esrael Girma">
+                    <p>Esrael Girma</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+    <section class="section" id="comments">
+        <div class="container">
+            <h2 class="section-title">Leave Us a Comment</h2>
+            <div class="contact-container">
+                <form action="#" class="contact-form" id="comment-form"> <div class="form-group">
+                        <label for="comment-name">Your Name</label> <input type="text" id="comment-name" placeholder="Enter your name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="comment-email">Your Email</label>
+                        <input type="email" id="comment-email" placeholder="Enter your email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="comment-message">Your Comment</label>
+                        <textarea id="comment-message" rows="5" placeholder="Tell us about our food..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Submit Comment</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="container">
+        <h2>ቦታ ያስይዙ / አግኙን (Reservation / Contact)</h2>
+        <form id="reservationForm">
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="name">ሙሉ ስም (Full Name):</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">ስልክ ቁጥር (Phone Number):</label>
+                    <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" placeholder="09xxxxxxxx" required>
+                </div>
+            </div>
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="date">ቀን (Date):</label>
+                    <input type="date" id="date" name="date" required>
+                </div>
+                <div class="form-group">
+                    <label for="time">ሰዓት (Time):</label>
+                    <input type="time" id="time" name="time" required>
+                </div>
+                <div class="form-group">
+                    <label for="guests">የእንግዶች ብዛት (Number of Guests):</label>
+                    <input type="number" id="guests" name="guests" min="1" max="20" value="2" required>
+                </div>
+            </div>
+            <div class="form-group">
+                <label for="message">ተጨማሪ መልዕክት (Additional Message):</label>
+                <textarea id="message" name="message" placeholder="(e.g., specific requests)"></textarea>
+            </div>
+            <button type="submit" class="btn">ቦታ ያስይዙ (Book a Table)</button>
+            <div id="formMessage" class="form-message"></div>
+        </form>
+    </section>
+
+  <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>ሴዋ ባህላዊ ቤት (Sewa Traditional House)</h3>
+                    <p>
+                        እውነተኛውን የኢትዮጵያ ምግብና መስተንግዶ ለትውልድ ማቆየት
+                        (Preserving authentic Ethiopian cuisine and hospitality for generations)
+                    </p>
+                </div>
+                <div class="footer-section">
+                    <h3>አድራሻ (Address)</h3>
+                    <ul>
+                        <li><a href="https://maps.app.goo.gl/YOUR_GOOGLE_MAPS_LINK_HERE" target="_blank">ቃሊቲ ቶታል አቅራቢያ, አዲስ አበባ (Near Kaliti Total, Addis Ababa)</a></li>
+                        <li>ስልክ (Phone): +251 9xx xxx xxxx</li>
+                        <li>ኢሜይል (Email): <a href="mailto:info@sewarestaurant.com">info@sewarestaurant.com</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>የስራ ሰዓት (Opening Hours)</h3>
+                    <ul>
+                        <li>ሰኞ - አርብ (Mon-Fri): 12:00 ጥዋት - 4:00 ምሽት</li>
+                        <li>ቅዳሜ - እሁድ (Sat-Sun): 01:00 ጥዋት - 3:00 ምሽት</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>ይከተሉን (Follow Us)</h3>
+                    <div class="social-links">
+                        <a href="#" target="_blank"><i class='bx bxl-facebook-circle'></i></a>
+                        <a href="#" target="_blank"><i class='bx bxl-instagram-alt'></i></a>
+                        <a href="#" target="_blank"><i class='bx bxl-tiktok'></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                © <?php echo date("Y"); ?> ሴዋ ባህላዊ ቤት. ሁሉም መብቶች የተጠበቁ ናቸው። (All Rights Reserved.)
+            </div>
+        </div>
+    </footer>
+
+
+
+    <script>
+    document.addEventListener("DOMContentLoaded", function() {
+
+        // --- Block 1: YOUR ORIGINAL CODE (UNCHANGED LOGIC) ---
+
+        const menuToggle = document.getElementById('mobile-menu');
+        const navLinksList = document.getElementById('nav-links'); // Renamed variable
+
+        if (menuToggle && navLinksList) {
+            menuToggle.addEventListener('click', () => {
+                navLinksList.classList.toggle('active');
+                menuToggle.classList.toggle('active');
+            });
+        }
+
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                if (navLinksList && navLinksList.classList.contains('active')) {
+                    navLinksList.classList.remove('active');
+                    if(menuToggle) menuToggle.classList.remove('active');
+                }
+            });
+        });
+
+        const filterButtons = document.querySelectorAll('.menu-filter-btn');
+        const menuItems = document.querySelectorAll('.menu-item');
+
+        filterButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                filterButtons.forEach(btn => btn.classList.remove('active'));
+                button.classList.add('active');
+                const category = button.getAttribute('data-category');
+
+                menuItems.forEach(item => {
+                    if (category === 'all' || item.getAttribute('data-category') === category) {
+                        item.classList.add('show');
+                    } else {
+                        item.classList.remove('show');
+                    }
+                });
+            });
+        });
+        
+        const modal = document.getElementById('imageModal');
+        const modalImg = document.getElementById('modalImage');
+        const galleryImages = document.querySelectorAll('.gallery-item img'); // Target only the IMG
+        const closeModal = document.getElementById('closeModal');
+
+        galleryImages.forEach(img => {
+            img.addEventListener('click', () => {
+                if (modal && modalImg) {
+                    modal.style.display = "block";
+                    modalImg.src = img.src;
+                }
+            });
+        });
+
+        if(closeModal) {
+            closeModal.addEventListener('click', () => {
+                if(modal) modal.style.display = "none";
+            });
+        }
+
+        if(modal) {
+            modal.addEventListener('click', (e) => {
+                if (e.target === modal) {
+                    modal.style.display = "none";
+                }
+            });
+        }
+
+        const reservationForm = document.getElementById('reservationForm');
+        const formMessage = document.getElementById('formMessage');
+
+        if(reservationForm) {
+            reservationForm.addEventListener('submit', (e) => {
+                e.preventDefault(); 
+                const name = document.getElementById('name').value;
+                const phone = document.getElementById('phone').value;
+                const date = document.getElementById('date').value;
+                
+                if (name === '' || phone === '' || date === '') {
+                    formMessage.textContent = 'እባክዎ ስም፣ ስልክ እና ቀንን ይሙሉ';
+                    formMessage.className = 'form-message error';
+                } else {
+                    formMessage.textContent = 'ቦታ ማስያዝዎ ተሳክቷል! በቅርቡ በስልክ እናረጋግጣለን።';
+                    formMessage.className = 'form-message success';
+                    reservationForm.reset(); 
+                }
+            });
+        }
+
+        
+        // --- Block 2: NEW & UPDATED CODE (CORRECTED) ---
+
+        /* --- SHOPPING CART FUNCTIONALITY --- */
+        const cartBtn = document.getElementById("cart-btn");
+        const cartSidebar = document.getElementById("cart-sidebar");
+        const cartCloseBtn = document.getElementById("cart-close-btn");
+        const cartOverlay = document.getElementById("cart-overlay");
+        
+        const addToCartGalleryButtons = document.querySelectorAll(".add-to-cart-gallery"); 
+        
+        const cartItemsList = document.getElementById("cart-items-list");
+        const cartCountEl = document.getElementById("cart-count");
+        const cartTotalEl = document.getElementById("cart-total");
+
+        let cart = []; 
+
+        function openCart() {
+            if(cartSidebar) cartSidebar.classList.add("active");
+            if(cartOverlay) cartOverlay.classList.add("active");
+        }
+
+        function closeCart() {
+            if(cartSidebar) cartSidebar.classList.remove("active");
+            if(cartOverlay) cartOverlay.classList.remove("active");
+        }
+
+        if (cartBtn) cartBtn.addEventListener("click", openCart);
+        if (cartCloseBtn) cartCloseBtn.addEventListener("click", closeCart);
+        if (cartOverlay) cartOverlay.addEventListener("click", closeCart);
+
+        addToCartGalleryButtons.forEach(button => {
+            button.addEventListener("click", (e) => {
+                const card = e.currentTarget.closest(".gallery-item"); 
+                
+                if (card) {
+                    const id = card.dataset.id;
+                    const name = card.dataset.name;
+                    const price = parseFloat(card.dataset.price);
+                    const imageEl = card.querySelector("img"); 
+                    const image = imageEl ? imageEl.src : ''; 
+                    
+                    addItemToCart(id, name, price, image);
+                    openCart(); 
+                }
+            });
+        });
+
+        function addItemToCart(id, name, price, image) {
+            const existingItem = cart.find(item => item.id === id);
+            
+            if (existingItem) {
+                existingItem.quantity++;
+            } else {
+                cart.push({ id, name, price, image, quantity: 1 });
+            }
+            updateCartUI();
+        }
+
+        function updateCartUI() {
+            if (!cartItemsList) return; 
+
+            cartItemsList.innerHTML = ""; 
+            let totalItems = 0;
+            let totalPrice = 0;
+
+            if (cart.length === 0) {
+                cartItemsList.innerHTML = "<p style='text-align: center; color: #777;'>Your cart is empty.</p>";
+            } else {
+                cart.forEach(item => {
+                    totalItems += item.quantity;
+                    totalPrice += item.price * item.quantity;
+
+                    const cartItem = document.createElement("div");
+                    cartItem.classList.add("cart-item");
+                    
+                    /* ==================================
+                       *** ማሻሻያው እዚህ ጋር ነው ***
+                       (Remove Icon ተቀይሯል)
+                       ================================== */
+                    cartItem.innerHTML = `
+                        <img src="${item.image}" alt="${item.name}">
+                        <div class="cart-item-info">
+                            <h4>${item.name}</h4>
+                            <p>${item.quantity} x ${item.price.toFixed(2)} ETB</p>
+                        </div>
+                        <button class="cart-remove-btn" data-id="${item.id}" aria-label="Remove item">
+                            <i class='bx bx-x-circle'></i> </button>
+                    `;
+                    cartItemsList.appendChild(cartItem);
+                });
+            }
+            
+            if(cartCountEl) cartCountEl.textContent = totalItems;
+            if(cartTotalEl) cartTotalEl.textContent = `Total: ${totalPrice.toFixed(2)} ETB`;
+            
+            addRemoveListeners();
+        }
+
+        function addRemoveListeners() {
+            const removeButtons = document.querySelectorAll(".cart-remove-btn");
+            removeButtons.forEach(button => {
+                button.addEventListener("click", (e) => {
+                    // Use .closest() to safely get the button and its data-id
+                    const id = e.currentTarget.closest(".cart-remove-btn").dataset.id;
+                    removeItemFromCart(id);
+                });
+            });
+        }
+
+        function removeItemFromCart(id) {
+            cart = cart.filter(item => item.id !== id);
+            updateCartUI();
+        }
+
+        /* --- NAVBAR ACTIVE STATE ON SCROLL (SCROLLSPY) --- */
+        const sections = document.querySelectorAll("section[id]");
+        const allNavLinks = document.querySelectorAll(".nav-link"); 
+
+        function scrollActive() {
+            const scrollY = window.pageYOffset;
+
+            sections.forEach(current => {
+                if (current.id) { 
+                    const sectionHeight = current.offsetHeight;
+                    const sectionTop = current.offsetTop - 150; 
+                    const sectionId = current.getAttribute("id");
+                    
+                    const currentNavLink = document.querySelector(`.nav-link[href*="${sectionId}"]`);
+
+                    if (currentNavLink) {
+                        if (scrollY > sectionTop && scrollY <= sectionTop + sectionHeight) {
+                            allNavLinks.forEach(link => link.classList.remove("active"));
+                            currentNavLink.classList.add("active");
+                        } else {
+                            currentNavLink.classList.remove("active");
+                        }
+                    }
+                }
+            });
+            
+            if (scrollY < 200) {
+                 allNavLinks.forEach(link => link.classList.remove("active"));
+                 const homeLink = document.querySelector('.nav-link[href="#hero"]');
+                 if(homeLink) homeLink.classList.add('active');
+            }
+        }
+
+        window.addEventListener("scroll", scrollActive);
+        
+        /* --- COMMENT FORM SUBMISSION (Dummy) --- */
+        const commentForm = document.getElementById("comment-form"); // Use new ID
+        if (commentForm) {
+            commentForm.addEventListener("submit", (e) => {
+                e.preventDefault(); 
+                alert("Thank you for your comment! We appreciate your feedback.");
+                commentForm.reset();
+            });
+        }
+
+    }); // End of "DOMContentLoaded"
+    </script>
+</body>
+</html>
